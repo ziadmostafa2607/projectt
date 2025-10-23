@@ -1,8 +1,3 @@
-ممتاز جدًا يا زياد 👌
-بما إن المشروع اللي انت رفعته خاص بمبيعات مطعم (Restaurant Sales Dashboard) — مشابه لمثال الـ Café اللي كتبته — فده **ملف README.md احترافي** بنفس الشكل اللي استخدمته في مشروعك الأول، لكن متعدل بالكامل ليناسب الصورة والمحتوى الجديد اللي في Power BI Dashboard 👇
-
----
-
 # 🍽️ Restaurant Sales Dashboard (Power BI)
 
 ## 📊 Overview
@@ -65,8 +60,3 @@ The project demonstrates professional skills in **data transformation (Power Que
 ---
 
 > 💡 This project is part of my portfolio showcasing professional Power BI dashboards and practical data analysis skills.
-
----
-
-تحب أضيف في الآخر **صورة من الداشبورد** (زي الصورة اللي فوق) داخل الـ README كمعاينة مرئية؟
-هتبقى حركة احترافية جدًا على GitHub وتخلي البروفايل بتاعك يبان منظم ومهتم بالتفاصيل.
